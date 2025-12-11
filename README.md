@@ -1,0 +1,2 @@
+# tradingview
+bb and std
